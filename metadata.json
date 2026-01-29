@@ -1,0 +1,5 @@
+{
+  "name": "Copy of HubSpot Minimalist Testbed",
+  "description": "A bare-bones environment for validating HubSpot tracking script integration.",
+  "requestFramePermissions": []
+}
