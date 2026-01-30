@@ -1,27 +1,28 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HS Test</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Start of HubSpot Embed Code -->
-    <script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/50759355.js"></script>
-    <!-- End of HubSpot Embed Code -->
-<script type="importmap">
-{
-  "imports": {
-    "react": "https://esm.sh/react@^19.2.4",
-    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
-    "react/": "https://esm.sh/react@^19.2.4/",
-    "@google/genai": "https://esm.sh/@google/genai@^1.38.0"
-  }
-}
-</script>
-<link rel="stylesheet" href="index.css">
-</head>
-<body class="bg-white text-gray-900 font-sans">
-    <div id="root"></div>
-<script type="module" src="index.tsx"></script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Minimal Site</title>
+    <meta name="description" content="Minimal static site for GitHub Pages" />
+    <style>
+      body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.4;margin:0;display:flex;align-items:center;justify-content:center;height:100vh;background:#fff;color:#111}
+      .card{max-width:680px;padding:28px;border-radius:12px;border:1px solid #eee;box-shadow:0 6px 24px rgba(17,17,17,0.06)}
+      a{color:#0366d6}
+      footer{margin-top:18px;font-size:13px;color:#666}
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Minimal repository site</h1>
+      <p>This repository now serves a minimal static page compatible with GitHub Pages (serve from the <strong>docs/</strong> folder).</p>
+      <p>Use the repository settings → Pages → Source: <strong>Main branch / docs folder</strong>.</p>
+      <p>Example links:</p>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/docs/">Docs root</a></li>
+      </ul>
+      <footer>Want a React app instead? Build to <strong>docs/</strong> and publish from there.</footer>
+    </main>
+  </body>
 </html>

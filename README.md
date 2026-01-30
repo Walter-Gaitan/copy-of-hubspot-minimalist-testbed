@@ -1,30 +1,27 @@
 <div align="center">
 <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Minimal static site for GitHub Pages
 
-# Run and deploy your AI Studio app
+This repository now includes a minimal static site in the `docs/` folder that can be served by GitHub Pages.
 
-This contains everything you need to run your app locally.
+Quick setup:
 
-View your app in AI Studio: https://ai.studio/apps/drive/1g5mRQE59cQLLu_esCeS3jp1QZ_0r8bKk
+- In your repository settings on GitHub, go to **Pages**.
+- Set **Source** to: **Main branch** / **docs folder** and save.
 
-## Run Locally
+The site will be available at `https://<your-username>.github.io/<repository>/` after a short deploy delay.
 
-**Prerequisites:**  Node.js
+If you want a React or built site instead, build your app locally and copy the build output into `docs/`, then commit and push.
 
+Example commands to publish a built site to `docs/` (adjust to your build tool):
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
-
-To publish a production-ready static site without GitHub Actions, build then copy the `dist/` output into a `docs/` folder (GitHub Pages can serve from `/docs` on `main`):
-
-```
-npm ci
-npm run publish:docs
+```bash
+# build (example for Vite)
+npm run build
+# copy output to docs/
+rm -rf docs && mkdir docs && cp -r dist/* docs/
 git add docs && git commit -m "Publish site" && git push origin main
 ```
 
-Then set GitHub Pages to serve from the `main` branch `/docs` folder in the repository settings.
+That's it — Pages will serve the plain HTML in `docs/` with no additional CI required.
+git add docs && git commit -m "Publish site" && git push origin main
